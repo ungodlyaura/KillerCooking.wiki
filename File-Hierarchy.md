@@ -1,3 +1,5 @@
 Project
 - Folder
--- Folder 2
+-content -> objects -> food -> ingredients 
+
+https://www.unrealdirective.com/resource/asset-naming-conventions
