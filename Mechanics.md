@@ -1,2 +1,0 @@
-hit button
-game work
