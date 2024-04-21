@@ -4,6 +4,7 @@ Target audience are players 8+ that enjoy roguelike or cooking simulator genres,
 
 ### A description of the ‘first 5 minute’ experience
 **How do they navigate the initial menus?**
+
 Initial menu is simple, with 3 buttons for starting the game, entering the options menu, and to exit the game. There are few options, including audio level and window settings. The menu options are selectable with the mouse.
 
 **How long until they start playing the game?**
