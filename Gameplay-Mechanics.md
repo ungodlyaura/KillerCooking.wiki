@@ -1,3 +1,4 @@
-to be done by rian 
-eg how player interacts w objects etc
-item functions etc
+-WASD Movement
+-Space to pickup items
+-E to interact with blocks
+-E to combine ingredients with another (if legal combination)
