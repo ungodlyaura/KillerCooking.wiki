@@ -1,5 +1,5 @@
 Project File Location:
-- Project/Content (Place Files Into Appropriate Folder. Ingrediants/Dishes in Food, Character related stuff in Characters), etc.)
+- Project/Content (Place Files Into Appropriate Folder. Ingredients/Dishes in Food, Character related stuff in Characters), etc.)
 
 Asset Naming Convention:
 - https://www.unrealdirective.com/resource/asset-naming-conventions
