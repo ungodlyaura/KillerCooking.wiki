@@ -1,6 +1,6 @@
-Scope of the game is a singleplayer roguelike cooking simulator. The player manages and upgrades their kitchen to serve the increasing number of customers, ensuring to poison only the customers outlined by the Rat King to complete as many levels as they can.
+Killer Cooking is a singleplayer roguelike cooking simulator. The player manages and upgrades their kitchen to serve the increasing number of customers, ensuring to poison only the customers outlined by the Rat King to complete as many levels as they can.
 
-Target audience are players 8+ that enjoy roguelike or cooking simulator genres, and the fantasy style. 
+Target audience are players aged 8+ that enjoy roguelike or cooking simulator genres, and the fantasy style. 
 
 ### A description of the ‘first 5 minute’ experience
 **How do they navigate the initial menus?**
@@ -15,7 +15,7 @@ After clicking start, the player is seen inside the kitchen of the Rat King’s 
 
 During the first level, there will be a small message indicating the controls ([WASD] to move, [E] to interact with objects and combine items, and [Space] to pickup/place items).
 The player receives orders from the order window in their kitchen where the customer will be waiting. The camera cuts to a 2D view of the customer giving their order, while an order note is displayed alongside filling in their desired food and ingredients. While the customer is giving their order, they may give dietary instructions or speak about themselves a bit. The player can use the customer’s dialogue to determine if they are a target (given by the Rat King’s orders) to be poisoned. The order notes will be numbered and shown on-screen throughout the level. After the customer has made their order, they will stand in line of the serving window, and must be served in order, only accepting their correct dish.  
-Ingredients can be grabbed from their respective barrel or crate and placed on/in the kitchen counters and appliances. When interacting, the ingredient will be processed (e.g. Cut or cooked) and can be placed onto other ingredients or serving dish (bowl or plate) to combine them. Each correctly served dish will reward the player with money (including poisoned). 
+Ingredients can be grabbed from their respective barrel or crate and placed on/in the kitchen counters and appliances. When interacting, the ingredient will be processed (e.g. Cut or cooked) and can be placed onto other ingredients or serving dish (bowl or plate) to combine them. Each correctly served dish will reward the player with money depending on the dish's score, which is calculated by how well it was cooked and the time to serve. 
 The main goal is to complete as many levels as possible.
 The player loses the game if too many customers have been incorrectly poisoned or have failed to serve all customers in the time limit of the level.
 
