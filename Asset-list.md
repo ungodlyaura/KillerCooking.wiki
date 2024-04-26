@@ -37,4 +37,5 @@
 * Poison
 
 **Recipes**
-* 
+* Stew
+* Kebab
