@@ -17,7 +17,7 @@ All cuttable ingredients have to be cut before mixed or cooked.
 |poison|❌ |✔️ |✔️| 
 
 
-Sauces and poison are uncuttable and are already 'prepared' ingredients.
+Sauces and poison are uncuttable and as such are already 'prepared' ingredients.
 
 ### Stew Recipe
 - cut 3 x ingredients 
