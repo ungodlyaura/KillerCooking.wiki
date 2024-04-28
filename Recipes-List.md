@@ -1,7 +1,7 @@
 ### Overall Recipe rules
-Each recipe has a maximum of 3 ingredients and a minimum of 1 (not including water or poison).* 
-The same ingredient can be used multiple times in a recipe.* 
-All cuttable ingredients have to be cut before mixed or cooked.* 
+Each recipe has a maximum of 3 ingredients and a minimum of 1 (not including water or poison).
+The same ingredient can be used multiple times in a recipe.
+All cuttable ingredients have to be cut before mixed or cooked.
 
 ### Ingredient compatibility
 
