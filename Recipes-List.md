@@ -1,4 +1,4 @@
-Overall Recipe rules
+### Overall Recipe rules
 each recipe has a maximum of 3 ingredients (not including water or poison) 
 
 ### Ingredient compatibility
