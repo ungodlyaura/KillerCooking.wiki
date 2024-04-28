@@ -12,6 +12,7 @@ each recipe has a maximum of 3 ingredients (not including water or poison)
 |lizard tail| ✔️|✔️|✔️|
 |slime|❌ |✔️| ❌ |
 |poison|❌ |✔️ |✔️| 
+|cheese|✔️|✔️|✔️|
 
 Sauces and poison are uncuttable and are already 'prepared' ingredients.
 
