@@ -1,5 +1,12 @@
+
+| Ingredient | cuttable | soup | Kebab |
+| --- | --- | --- | --- |
+| Flower| 👍 | 👍 
+| Hand | Show file differences that haven't been staged |
+
+
 ### Ingredient compatibility and type (table wip)
-INGREDIENT NAME | CUTTABLE | COMPATIBLE W SOUP | COMPATIBLE W KEBAB |
+:INGREDIENT NAME: | :CUTTABLE: | : SOUP : | : KEBAB : |
 flower
 hand
 mushroom
