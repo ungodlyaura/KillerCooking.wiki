@@ -1,5 +1,7 @@
 ### Overall Recipe rules
-each recipe has a maximum of 3 ingredients (not including water or poison) 
+Each recipe has a maximum of 3 ingredients and a minimum of 1 (not including water or poison).
+The same ingredient can be used multiple times in a recipe.
+All cuttable ingredients have to be cut before mixed or cooked.
 
 ### Ingredient compatibility
 
@@ -10,9 +12,10 @@ each recipe has a maximum of 3 ingredients (not including water or poison)
 |mushroom|✔️|✔️|✔️|
 |eyeballs| ✔️|✔️|✔️|
 |lizard tail| ✔️|✔️|✔️|
+|cheese|✔️|✔️|✔️|
 |slime|❌ |✔️| ❌ |
 |poison|❌ |✔️ |✔️| 
-|cheese|✔️|✔️|✔️|
+
 
 Sauces and poison are uncuttable and are already 'prepared' ingredients.
 
