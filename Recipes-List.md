@@ -1,18 +1,19 @@
+Overall Recipe rules
+each recipe has a maximum of 3 ingredients (not including water or poison) 
 
-| Ingredient | cuttable | soup | Kebab |
+### Ingredient compatibility
+
+| Ingredient | cuttable | stew | Kebab |
 | --- | --- | --- | --- |
-| Flower| 👍 | 👍 
-| Hand | Show file differences that haven't been staged |
+| Flower| ✔️ | ✔️ | ✔️ |
+| Hand | ✔️|✔️|✔️|
+|mushroom|✔️|✔️|✔️|
+|eyeballs| ✔️|✔️|✔️|
+|lizard tail| ✔️|✔️|✔️|
+|slime|❌ |✔️| ❌ |
+|poison|❌ |✔️ |✔️| 
 
-
-### Ingredient compatibility and type (table wip)
-:INGREDIENT NAME: | :CUTTABLE: | : SOUP : | : KEBAB : |
-flower
-hand
-mushroom
-eyeballs
-lizard tail
-slime
+Sauces and poison are uncuttable and are already 'prepared' ingredients.
 
 ### Stew Recipe
 - cut 3 x ingredients 
