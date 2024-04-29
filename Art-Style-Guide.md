@@ -1,7 +1,10 @@
 ### Inspiration/Mood boards
-character;
-environment;
-texturing style;
+character inspiration
+![IMG_0956](https://github.com/ungodlyaura/RatKitchen/assets/163878608/e0a95768-9e62-4dae-9b11-9ad9eb59e590)
+Environment inspiration
+![IMG_0958](https://github.com/ungodlyaura/RatKitchen/assets/163878608/765aad83-53ca-49f3-8bed-ad47202beb78)
+Texturing style inspiration
+![IMG_0960](https://github.com/ungodlyaura/RatKitchen/assets/163878608/20a420a8-8d24-4bcd-acff-054406a86218)
 
 ### Colour Palette
 the colours for environment objects will stick to mostly greys and browns to retain a medieval age
