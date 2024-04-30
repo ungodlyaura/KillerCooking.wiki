@@ -5,7 +5,7 @@ Target audience are players aged 8+ that enjoy roguelike or cooking simulator ge
 ### A description of the ‘first 5 minute’ experience
 **How do they navigate the initial menus?**
 
-Initial menu is simple, with 3 buttons for starting the game, entering the options menu, and to exit the game. There are few options, including audio level and window settings. The menu options are selectable with the mouse.
+Initial menu is simple, with 3 buttons for starting the game, entering the options menu, and to exit the game. There are few options, including window settings and V-sync. The menu options are selectable with the mouse.
 
 **How long until they start playing the game?**
 
@@ -21,4 +21,4 @@ The player loses the game if too many customers have been incorrectly poisoned o
 
 **Why would they want to keep playing this game for more than 5 minutes?**
 
-As the player progresses, new ingredients will become available in their kitchen for new dishes to serve, and there will be more types of customers. The player can purchase upgrades for their kitchen between levels to add more counters or improve stations (e.g. faster cutting and cooking) to help them complete the increasing difficulty of levels. The time limit will remain the same, but there will be an increasing number of customers with more complex orders, and the player must remember the Rat Kin’s order and keep track of each customer that needs to be poisoned. 
+As the player progresses, new ingredients will become available in their kitchen for new dishes to serve, and there will be more types of customers. The player can purchase upgrades for their kitchen between levels to add more counters or improve stations (e.g. faster cutting and cooking) to help them complete the increasing difficulty of levels. The time limit will remain the same, but there will be an increasing number of customers with more complex orders, and the player must remember the Rat King’s order and keep track of each customer that needs to be poisoned. 
