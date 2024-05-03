@@ -6,6 +6,14 @@
 * Oven
 * Pump
 * Stove
+* Order Window
+* Door
+* Lantern
+* Hand Crate
+* Mushroom Crate
+* Eye Crate
+* Flower Crate
+* Tail Crate
 
 ### Additional Items
 * Bowl
@@ -14,6 +22,7 @@
 * Cleaver
 * Cutting Board
 * Pot
+* Poison Rack
 
 ### Characters
 * Rat
@@ -26,7 +35,7 @@
 
 ### Food
 **Ingredients**
-(includes cut version of ingredient)
+(includes cut version of ingredient if applicable)
 * Cheese
 * Eyeballs
 * Flowers
@@ -34,8 +43,8 @@
 * Lizard Tails
 * Mushroom
 * Slime Sauce Jar
-* Poison
+* Poison Vial
 
 **Recipes**
 * Stew
-* Kebab
+* Skewer
