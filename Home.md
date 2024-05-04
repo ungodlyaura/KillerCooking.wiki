@@ -1,4 +1,4 @@
-Welcome to the Killer Kitchen wiki!
+Welcome to the Killer Cooking wiki!
 
 
 
