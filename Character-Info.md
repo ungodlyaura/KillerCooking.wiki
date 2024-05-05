@@ -1,7 +1,7 @@
 ### Character Story
-Our game stars a shy rat chef and his stressful time making food for monsters. Every creature has their own unique likes and dislikes and you have to make them food with their tastes in mind. But... Your boss is forcing you to poison his enemies food!
+Our game stars a shy rat chef and his stressful time making food for monsters. Every creature has its own unique likes and dislikes and you have to make them food with their tastes in mind. But... Your boss is forcing you to poison his enemies' food!
 
-Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops and so on.
+Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops etc. 
 
 ### Character Model Info
 
@@ -16,6 +16,6 @@ The character textures are a size of 2k resolution.
 
 -Dialogue is shown at the bottom of the screen when the interaction is started
 
--Character text boxes/animations show the customers mood/attitude
+-Character text boxes/animations show the customers mood/attitude aswell as the poses the customers have.
 
 -The order sheet will be on the middle left/ middle right of the screen and there will be a symbol/indication for which customers your boss wants you to poison.
