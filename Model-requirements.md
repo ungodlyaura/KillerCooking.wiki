@@ -7,9 +7,9 @@
 
 -Smoothing groups and smooth mesh on
 
--Try to keep the models middle-sized poly, keeping performance in mind
+-Try to keep the models middle-sized poly
 
--Below is a image showing all the specifics
+-Below is an image showing all the specifics
 
 ![Modelling Export](https://github.com/ungodlyaura/KillerCooking/assets/163966672/f9a1d9d1-5795-4846-816d-1d50069dd239)
 
@@ -27,7 +27,7 @@
 
 
 ### Collision Meshes
--The collision meshes we may need are for the rat and for the items. The rat will have a basic box collision and the items will use box collisions, unless if a model accurate collision is needed.
+-The collision meshes we may need are for the rat and for the items. The rat will have a basic box collision and the items will use box collisions, unless if a model-accurate collision complexity is needed.
 
 
 ### Poly Counts For Assets
