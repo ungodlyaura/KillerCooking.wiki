@@ -21,5 +21,3 @@
 -The Floor and Wall textures are 2k resolution textures
 
 
-### Poly Sizes for Models
--
