@@ -16,4 +16,6 @@ The character textures are a size of 2k resolution.
 
 -Dialogue is shown at the bottom of the screen when the interaction is started
 
+-Character text boxes/animations show the customers mood/attitude
+
 -The order sheet will be on the middle left/ middle right of the screen and there will be a symbol/indication for which customers your boss wants you to poison.
