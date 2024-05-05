@@ -7,9 +7,8 @@ Texturing style inspiration
 ![IMG_0960](https://github.com/ungodlyaura/RatKitchen/assets/163878608/20a420a8-8d24-4bcd-acff-054406a86218)
 
 ### Colour Palette
-the colours for the environment objects will stick to mostly greys and browns to retain a medieval theme.
-
-as for ingredients they should each have a main colour to make them easier to distinguish, an exception to this being if they are different types of ingredients, a sauce/seasoning ingredient can share the same main colour as a regular ingredient. 
+The colours for the environment objects will stick to mostly greys and browns to retain a medieval theme.
+As for ingredients they should only have a few colours to keep them from being too complicated.
 
 ### Textures
 Textures will have a painterly style to them, similar to riots arcane.
