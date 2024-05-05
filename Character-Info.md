@@ -3,9 +3,10 @@ Our game stars a shy rat chef and his stressful time making food for monsters. E
 
 Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops and so on.
 
-### Character Poly Counts
+### Character Model Info
 
 The characters have mid-range poly counts with our main character having <10k tris and the NPC's having a bit less around 8k tris.
+The character textures are a size of 2k resolution.
 
 ### Npc Behaviour
 
