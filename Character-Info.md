@@ -1,7 +1,7 @@
 ### Character Story
 Our game stars a shy rat chef and his stressful time making food for monsters. Every creature has its own unique likes and dislikes and you have to make them food with their tastes in mind. But... Your boss is forcing you to poison his enemies' food!
 
-Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops etc. 
+Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops etc. These creatures frequently eat food and visit the kitchen and the boss has made sure the kitchen is stocked with some... questionable ingredients so the customers keep coming back.
 
 ### Character Model Info
 
