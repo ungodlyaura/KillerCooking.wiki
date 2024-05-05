@@ -15,4 +15,5 @@
 
 -Character textures 2k resolution textures each
 -Asset texture sizes are generally 1k resolution textures, for all of the smaller assets like food, kitchen appliances and others, but some are more/less depending on the model and its importance/priority 
+
 -The Floor and Wall textures are 2k resolution textures
