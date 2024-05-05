@@ -21,7 +21,7 @@
 -The Floor and Wall textures are 2k resolution textures
 
 
-Collision Meshes
+### Collision Meshes
 -The collision meshes we may need are for the rat and for the items. The rat will have a basic box collision and the items will use box collisions, unless if a model accurate collision is needed.
 
 
