@@ -7,8 +7,6 @@
 * Pump
 * Stove
 * Order Window
-* Door
-* Lantern
 * Hand Crate
 * Mushroom Crate
 * Eye Crate
@@ -32,6 +30,8 @@
 ### Environment
 * Floor
 * Wall
+* Lamp
+* Door
 
 ### Food
 **Ingredients**
