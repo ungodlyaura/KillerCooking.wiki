@@ -31,3 +31,7 @@
 
 
 ### Poly Counts For Assets
+-Large blocks have upto 10k tris
+-Ingredients and recipes are upto 5k tris
+-Food crates have high poly count as they have multiple ingredients
+-Smaller objects are upto 1k
