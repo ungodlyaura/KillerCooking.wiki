@@ -19,3 +19,10 @@ The character textures are a size of 2k resolution.
 -Character text boxes/animations show the customers mood/attitude aswell as the poses the customers have.
 
 -The order sheet will be on the middle left/ middle right of the screen and there will be a symbol/indication for which customers your boss wants you to poison.
+
+
+### Goblin
+
+### Mothman
+
+### Slime
