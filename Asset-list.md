@@ -27,6 +27,7 @@
 * Rat
 * Goblin
 * Mothman
+* Slime
 
 ### Environment
 * Floor
