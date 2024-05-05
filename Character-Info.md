@@ -4,7 +4,7 @@ Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman
 
 The characters have mid-range poly counts with our main character having <10k tris and the NPC's having a bit less around 8k tris.
 
-### npc behaviour
+### Npc Behaviour
 
 -When first approaching the counter to talk to a customer, the poses goes from; Starting/approach pose for the conversation, talking pose and then when the conversation is over a stop talking/conversation over pose.
 
