@@ -24,11 +24,3 @@ The character textures are a size of 2k resolution.
 ### Rigging, Animation and Posing
 -The character rigs are mainly simple in maya made rigs, or made with AccuRig. Our rat is a main character and it would look strange without animations so our main character has idle animations, walking with and without holding an item. The customer characters have rigs aswell, but are just using poses instead of animations as it makes more sense for our game.
 
-### Goblin
-
-
-### Mothman
-
-
-### Slime
-
