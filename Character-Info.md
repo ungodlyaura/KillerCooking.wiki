@@ -23,6 +23,9 @@ The character textures are a size of 2k resolution.
 
 ### Goblin
 
+
 ### Mothman
 
+
 ### Slime
+
