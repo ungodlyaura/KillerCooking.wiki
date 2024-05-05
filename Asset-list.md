@@ -21,6 +21,7 @@
 * Cutting Board
 * Pot
 * Poison Rack
+* Coal
 
 ### Characters
 * Rat
