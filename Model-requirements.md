@@ -7,4 +7,4 @@
 
 -Smoothing groups and smooth mesh on
 
--
+-Try to keep the models middle-sized poly, keeping performance in mind
