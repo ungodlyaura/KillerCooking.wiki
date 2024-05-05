@@ -12,6 +12,7 @@
 * Eye Crate
 * Flower Crate
 * Tail Crate
+* Cheese Crate
 
 ### Additional Items
 * Bowl
