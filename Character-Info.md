@@ -13,3 +13,7 @@ The character textures are a size of 2k resolution.
 -When first approaching the counter to talk to a customer, the poses goes from; Starting/approach pose for the conversation, talking pose and then when the conversation is over a stop talking/conversation over pose.
 
 -Customer bench doesn't show the models arriving but the bell will go off when a customer has arrived/if they are impatient.
+
+-Dialogue is shown at the bottom of the screen when the interaction is started
+
+-The order sheet will be on the middle left/ middle right of the screen and there will be a symbol/indication for which customers your boss wants you to poison.
