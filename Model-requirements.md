@@ -9,6 +9,8 @@
 
 -Try to keep the models middle-sized poly, keeping performance in mind
 
+-Below is a image showing all the specifics
+
 ![Modelling Export](https://github.com/ungodlyaura/KillerCooking/assets/163966672/f9a1d9d1-5795-4846-816d-1d50069dd239)
 
 
