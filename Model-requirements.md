@@ -32,7 +32,7 @@
 
 ### Poly Counts For Assets
 
--Large blocks have upto 10k tris
+-Large blocks and characters have upto 10k tris
 
 -Ingredients and recipes are upto 5k tris
 
