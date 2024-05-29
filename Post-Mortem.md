@@ -12,6 +12,7 @@
 * Lighting shadows due to assets not optimised for baked lighting
 * Dialogue needed to be rewritten multiple times
 * Importing/Exporting assets (being wrong size, textures unlinked etc.)
+* 
 
 ## What would you change or do differently next time?
 * Add a tutorial level or more tutorials for the first level
