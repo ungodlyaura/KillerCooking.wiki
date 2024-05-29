@@ -4,6 +4,7 @@
 * Player movement works
 * Programming good
 * File organisation
+* Team communication
 
 ## What did not go well?
 * Upload our progress to Github sooner
@@ -14,4 +15,4 @@
 
 ## What would you change or do differently next time?
 * Add a tutorial level or more tutorials for the first level
-
+* More planning in beginning for poly counts
