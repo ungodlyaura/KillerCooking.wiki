@@ -1,7 +1,7 @@
 ## What went well?
 * Visually appealing game
 * Working Unreal Engine game 
-* Player movement
+* Player movement works
 * Programming good
 * File organisation
 
@@ -13,4 +13,5 @@
 * Importing/Exporting assets (being wrong size, textures unlinked etc.)
 
 ## What would you change or do differently next time?
+* Add a tutorial level or more tutorials for the first level
 
