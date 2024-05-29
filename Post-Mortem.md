@@ -1,6 +1,16 @@
 ## What went well?
+* Visually appealing game
+* Working Unreal Engine game 
+* Player movement
+* Programming good
+* File organisation
 
 ## What did not go well?
+* Upload our progress to Github sooner
+* Utilise Trello more often
+* Lighting shadows due to assets not optimised for baked lighting
+* Dialogue needed to be rewritten multiple times
+* Importing/Exporting assets (being wrong size, textures unlinked etc.)
 
 ## What would you change or do differently next time?
 
