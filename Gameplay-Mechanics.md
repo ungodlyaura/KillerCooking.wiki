@@ -1,22 +1,52 @@
-# WASD Movement
-- Uses UE's inbuilt movement systems.
-# Space to pickup items.
-- Shoots a ray in-front of the player looking for interactable blocks and runs their code.
-# E to interact with blocks.
-- Shoots a ray in-front of the player looking for interactable blocks and runs their code.
-# E to combine ingredients with another (if legal combination).
-- Checks the player item and counter item, if on a list of correct combinations then combine them.
-- You can poison food this way by combining any food with poison.
-# Stove/Pot cooking objects
-- Increases an ingredients cook value and turns it to charcoal if it's too high.
-# Customers order food
-- Customers come every 30~ seconds and place an order of a specified finished dish.
-- Multiple Customers can be waiting, you have to serve the first one that ordered.
-# You can serve customers their food
-- Food has a score depending on how well cooked it was.
-- The score is a factor in how much money you get, as well as time to serve, randomness, poisoned or not.
-# Main menu
-- Play button
-- Credits button
-- Settings menu
-- Exit button
+# Gameplay Mechanics
+
+## 1. **Main Menu**
+- **Play Button**: Start the game.
+- **Settings**: Adjust game settings, including:
+  - FPS
+  - Window Mode
+  - V-Sync
+  - Resolution
+- **Credits**: View the credits.
+- **Exit**: Exit the game.
+
+## 2. **Player Controls**
+- **Movement**: Use `WASD` keys to move the player character.
+- **Interact**:
+  - `E`: Hold to cut ingredients, start up the oven, and submit dishes.
+  - `Space`: Pick up or swap items with a block.
+
+## 3. **Game Start**
+- **Kill Reason**: At the start of the game, a random "kill reason" is chosen. Customers that match this reason must have their food poisoned.
+
+## 4. **Customers**
+- **Impatience Meter**: Customers have an impatience meter that increases over time.
+  - **Leaving**: If the impatience meter maxes out, the customer leaves.
+- **Talking to Customers**: Go to counter with popup and press E to talk to customers to get their order.
+- **Order Docket**: UI shows the recipe for the customer's order and their impatience meter.
+
+## 5. **Cooking Process**
+- **Ingredients**:
+  - There are 6 main ingredients that must be cut on a cutting board by holding `E` for 2~ seconds (progress bar shows cutting progress).
+  - Ingredients are then placed into a cooker to cook (each cooker has a unique cooking time).
+- **Cookers**:
+  - **Oven**: Requires starting fire by holding `E` for a few seconds each time you cook something.
+  - **Grill**: Requires the food item to already be on a skewer (stick).
+  - **Stove**: Requires water placed in each time you cook something.
+- **Cooking Progress**: A progress bar shows how much the food is cooked, with a "sweet spot" for when to take out.
+- **Serving**: Place the dish on the serving block and press `E` to submit it to the customer.
+- **Poisoning**: Add poison before, during or after cooking to poison the dish, but only for customers matching the "kill reason."
+
+## 6. **Timers and Score**
+- **5-Minute Timer**: A timer displayed in the UI counts down from 5 minutes.
+- **Food Score**: The score is based on how well the food is cooked. Higher scores for more money from customers.
+- **Poisoning**: You won't receive money for poisoned dishes, but you must poison the correct customers to win.
+
+## 7. **Inventory and Items**
+- **Inventory UI**: Displays the item you are holding as an icon.
+- **Crates**: Used to get infinite ingredients or sticks.
+- **Mimic Barrel**: Used as a trash bin for any item.
+
+## 8. **Game Objectives**
+- **Correct Poisoning**: You must poison customers that fit the "kill reason" to win.
+- **Customer Satisfaction**: Serve the correct dishes in a timely manner with best cook score to earn the most money.
