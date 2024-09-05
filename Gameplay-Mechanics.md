@@ -47,6 +47,9 @@
 - **Crates**: Used to get infinite ingredients or sticks.
 - **Mimic Barrel**: Used as a trash bin for any item.
 
-## 8. **Game Objectives**
+## 8 **Block moving/layout changer**
+- **Block Moving**: Click a block that allows you to hover to different spots, R to rotate and click again to place down.
+
+## 9. **Game Objectives**
 - **Correct Poisoning**: You must poison customers that fit the "kill reason" to win.
 - **Customer Satisfaction**: Serve the correct dishes in a timely manner with best cook score to earn the most money.
