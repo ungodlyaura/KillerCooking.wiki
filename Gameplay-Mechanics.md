@@ -24,6 +24,7 @@
   - **Leaving**: If the impatience meter maxes out, the customer leaves.
 - **Talking to Customers**: Go to counter with popup and press E to talk to customers to get their order.
 - **Order Docket**: UI shows the recipe for the customer's order and their impatience meter.
+- **Traits/Accessories**: Customers can have 2 traits, talking and physical trait. These will be a tell on if they are a kill target
 
 ## 5. **Cooking Process**
 - **Ingredients**:
