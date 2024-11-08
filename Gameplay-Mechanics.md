@@ -53,3 +53,9 @@
 ## 9. **Game Objectives**
 - **Correct Poisoning**: You must poison customers that fit the "kill reason" to win.
 - **Customer Satisfaction**: Serve the correct dishes in a timely manner with best cook score to earn the most money.
+
+## 10. **Ghosts**
+- **Ghost Spawning**: When you kill a customer, they will spawn a ghost.
+- **Ghost Attacking**: Ghosts will move around randomly selecting a tile to go to, with a chance of spawning an attack on the floor or messing with counters.
+- **Ghost Attacks**: Bomb- explodes after some time in an area, Fire- will burn the player if they stand on it, Oil- will slip the player stunning them for a couple seconds, Nuke- will start a count down above it, will explode and damage player if they don't disable it in time.
+- **Ghost Other 'Attacks'**: Places charcoal on empty counter, replaces stick with charcoal stick, poison the next item from food givers, hide cooking progress bar on cookers, replaces cut food with its uncut type.
