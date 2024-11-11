@@ -1,4 +1,6 @@
-Killer Cooking is a single player rogue-like cooking simulator. The player manages their kitchen to serve the customers, ensuring to poison only the necessary targets outlined by the Rat King to survive each day in the kitchen.
+Killer Cooking is a new take on roguelike cooking simulators. You run around as a rat chef, preparing and serving dishes in a dungeon kitchen. There are monster parts to cook, and ghouls to serve, but most importantly… the king rat’s orders to follow. You work for the king rat and each day he informs you of his nemeses, customers that need to be removed. It’s up to you to find these customers and poison their food! But be warned, for you will be punished for any deaths. The rat king will take a part of your life away for any innocent deaths, and customers will hold their grudge against you as they haunt you as a ghost! They will do everything to make your life miserable or even try to end it. However, there are upgrades available to help you live a little longer. How long can you survive?
+
+In short: Killer Cooking is a single player rogue-like cooking simulator. The player manages their kitchen to serve the customers, ensuring to poison only the necessary targets outlined by the Rat King to survive each day in the kitchen.
 
 Target audience are players aged 8+ that enjoy roguelike or cooking simulator genres, and the fantasy style. 
 
