@@ -1,18 +1,31 @@
+### Accessories
+* Jester Hat
+* Cult Cloak
+* Emo Hat
+* Necklace
+* Pendant
+* Crown
+* Sheriff Hat
+* Cap
+* Scarf
+
+Attacks
+* Bomb
+* Nuke
+* Oil
+
 ### Blocks
 * Barrel
 * Mimic Barrel
 * Counter
 * Dish Rack
+* Food Crate
+* Food Crate Broken
 * Oven
 * Pump
 * Stove
+* Kebab Cooker (Grill)
 * Order Window
-* Hand Crate
-* Mushroom Crate
-* Eye Crate
-* Flower Crate
-* Tail Crate
-* Cheese Crate
 
 ### Additional Items
 * Bowl
@@ -22,6 +35,7 @@
 * Cutting Board
 * Pot
 * Poison Rack
+* Stick Rack
 * Coal
 
 ### Characters
@@ -29,12 +43,17 @@
 * Goblin
 * Mothman
 * Slime
+* Mushroom man
+* Ghost
 
 ### Environment
 * Floor
 * Wall
 * Lamp
 * Door
+* Chair
+* Table
+* Bar Seat
 
 ### Food
 **Ingredients**
@@ -45,7 +64,7 @@
 * Hands
 * Lizard Tails
 * Mushroom
-* Slime Sauce Jar
+* Slime Sauce Jar (unused)
 * Poison Vial
 
 **Recipes**
