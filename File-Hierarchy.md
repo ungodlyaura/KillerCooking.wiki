@@ -3,7 +3,7 @@
 Correct folder for assets:
 
 - **Blocks**: Mesh assets, UE Actor blocks
-- **Characters**: Character Mesh, Rig (not controllable player)
+- **Characters**: Character Mesh, Rig, BP's (controllable player BP as well)
 - **Environment**: Wall/Floor mesh or other scenery mesh
 - **Food**: Food Mesh, UE Actor foods
 - **Levels**: Maps/levels + data stuff for them
@@ -12,8 +12,12 @@ Correct folder for assets:
 - **Textures**: Textures for mesh
 - **ThirdPerson**: Controllable player assets
 - **UI**: Widgets and Textures (Images)
+- **WwiseAudio**: Sound events/triggers
+- **Attacks**: Ghost attack's blueprint actors
+- **Accessories**: Accessory mesh's
+- **Sound**: .Wav files that are played outside of using Wwise
 
-All concept art goes into the same location as the object.
+All concept art, fbx, anything that isn't .uasset goes to the artsvn
 
 ## Asset Naming Convention
 
