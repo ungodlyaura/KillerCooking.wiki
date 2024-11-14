@@ -30,6 +30,10 @@
 - **Ingredients**:
   - There are 6 main ingredients that must be cut on a cutting board by holding `E` for 2~ seconds (progress bar shows cutting progress).
   - Ingredients are then placed into a cooker to cook (each cooker has a unique cooking time).
+- **Combination**:
+  - **Normal Combine**: While an item is cooking, you can combine a second cut ingredient with it.
+  - **Skewer**: To make skewers, you can combine a cut ingredient with a stick to make a skewer you can cook.
+  - **Poison**: You can combine a vial of poison on any food item to kill the customer
 - **Cookers**:
   - **Oven**: Requires starting fire by holding `E` for a few seconds each time you cook something.
   - **Grill**: Requires the food item to already be on a skewer (stick).
