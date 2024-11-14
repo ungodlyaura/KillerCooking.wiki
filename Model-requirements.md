@@ -21,19 +21,27 @@
 
 -Character textures 1k resolution textures each, as they show up close during customer ordering
 
--Asset texture sizes are 256x
+-Other asset texture sizes are 256x
 
 
 ### Collision Meshes
 -The collision meshes we may need are for the rat and for the items. The rat will have a basic box collision and the items will use box collisions, unless if a model-accurate collision complexity is needed.
 
+### Physics
+-Ghost uses cloth physics with wind simulation for a wavy-like effect
+
 
 ### Poly Counts For Assets
+Polys are further reduced in engine as the algorithm is quite good.
 
--Large blocks and characters have upto 10k tris
+-Characters are modelled under 10k tris. Scaled to around 3k in-game
 
--Ingredients and recipes are upto 5k tris
+-Ingredients are modelled upto 2k, most being under 1k. Scaled to around 500 in-game
 
--Food crates have high poly count as they have multiple ingredients
+-Accessories are modelled upto 2k. Scaled to around 500 in-game
 
--Smaller objects are upto 1k
+-Attacks modelled upto 1k. Scaled to around 200-500 in-game.
+
+-Other assets/blocks are modelled upto 2k. Scaled to upto 500 in-game.
+
+-Larger/complex blocks (cookers and barrels) are modelled upto 5k. Scaled to around 2-3k in-game.
