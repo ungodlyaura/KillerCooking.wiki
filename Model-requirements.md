@@ -17,13 +17,11 @@
 
 
 ### Textures
+-Source textures are imported at 2k/1k, but scaled down in engine. Below lists the scaled res in-game.
 
--Character textures 2k resolution textures each
+-Character textures 1k resolution textures each, as they show up close during customer ordering
 
-
--Asset texture sizes are generally 1k resolution textures, for all of the smaller assets like food, kitchen appliances and others, but some are more/less depending on the model and its importance/priority 
-
--The Floor and Wall textures are 2k resolution textures
+-Asset texture sizes are 256x
 
 
 ### Collision Meshes
