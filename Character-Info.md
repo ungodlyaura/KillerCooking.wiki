@@ -5,7 +5,7 @@ Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman
 
 ### Character Model Info
 The character model and npcs were all aimed to be under 10k Tris,
- And using a remesher in unreal the average tri counts for npcs was 3000 Tris. Heres a chart of the tri counts of each npc
+ And using a remesher in unreal the average tri counts for npcs was 3000 Tris. Heres a chart of the tri counts of each npc.
 ![chart](https://github.com/user-attachments/assets/7a9881ac-4cb0-48c9-aff9-8b50c24f0d49)
 
 
