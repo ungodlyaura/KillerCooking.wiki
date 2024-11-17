@@ -14,7 +14,7 @@ Ingredients List and Compatibility:
 
 | Ingredient   | Cuttable | Stew | Skewer | Plate |
 |--------------|----------|------|--------|-------|
-| Flower       | ✔️       | ❌   | ❌     | ✔️    |
+| Flower       | ✔️       |✔️ | ❌     | ✔️    |
 | Hand         | ✔️       | ✔️   | ✔️     | ✔️    |
 | Mushroom     | ✔️       | ✔️   | ✔️     | ✔️    |
 | Lizard Tail  | ✔️       | ✔️   | ✔️     | ✔️    |
