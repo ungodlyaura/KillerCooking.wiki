@@ -1,6 +1,4 @@
-Postmortem Sem2 
-
-## 1. What went right / worked well or better than expected? 
+## What went right / worked well or better than expected? 
 
 *  Trello was used consistently. 
 *  Devlog was posted every week 😊 . 
@@ -13,7 +11,7 @@ Postmortem Sem2
 *  Optimised almost all models+textures for performance. 
 *  Good amount of testing. 
 
-## 2. What went wrong / didn’t really work? 
+## What went wrong / didn’t really work? 
 
 *    Poly counts between assets were inconsistent and had to be changed. 
 *    Texture styles/sizes being inconsistent across people's assets. 
@@ -25,7 +23,7 @@ Postmortem Sem2
 *    Tutorial needing improvements – more interactive tutorial needed. 
 *    Lot of sound uploaded all at the end, gradual uploads would be better. 
 
-## 3. What would you do differently next time (or if you had your time over)? 
+## What would you do differently next time (or if you had your time over)? 
 
 *    Spend time clarifying art guidelines much earlier in the project. 
 *    Some members need to do more testing and add more issues to the issue tracker. 
