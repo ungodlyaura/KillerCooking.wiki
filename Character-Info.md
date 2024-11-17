@@ -4,9 +4,7 @@ Our game stars a shy rat chef and his stressful time making food for monsters. E
 Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops etc. These creatures frequently eat food and visit the kitchen and the boss has made sure the kitchen is stocked with some... questionable ingredients so the customers keep coming back.
 
 ### Character Model Info
-
-The characters have mid-range poly counts with our main character having <10k tris and the NPC's having a bit less around 8k tris.
-The character textures are a size of 2k resolution.
+The character model and npcs were all aimed to be under 10k Tris, And using a remesher in unreal the average tri counts for npcs was 3000 Tris 
 
 ### Character Behaviour
 
@@ -22,5 +20,5 @@ The character textures are a size of 2k resolution.
 
 
 ### Rigging, Animation and Posing
--The character rigs are mainly simple in maya made rigs, or made with AccuRig. Our rat is a main character and it would look strange without animations so our main character has idle animations, walking with and without holding an item. The customer characters have rigs aswell, but are just using poses instead of animations as it makes more sense for our game.
+-The character rig will only be needed for the main playable character as of now, and the npcs will get riggs and animations later on in the project if we have time for that.
 
