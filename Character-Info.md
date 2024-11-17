@@ -4,7 +4,10 @@ Our game stars a shy rat chef and his stressful time making food for monsters. E
 Our characters are from classic fantasy tropes such as; Goblins, Slimes, Mothman, skeletons, vampires, witches/wizards, cyclops etc. These creatures frequently eat food and visit the kitchen and the boss has made sure the kitchen is stocked with some... questionable ingredients so the customers keep coming back.
 
 ### Character Model Info
-The character model and npcs were all aimed to be under 10k Tris, And using a remesher in unreal the average tri counts for npcs was 3000 Tris. Heres 
+The character model and npcs were all aimed to be under 10k Tris,
+ And using a remesher in unreal the average tri counts for npcs was 3000 Tris. Heres a chart of the tri counts of each npc
+![chart](https://github.com/user-attachments/assets/7a9881ac-4cb0-48c9-aff9-8b50c24f0d49)
+
 
 
 ### Character Behaviour
